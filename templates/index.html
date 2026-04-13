@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Microclimate System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Enter Village/City OR Click Map</h2>
+
+    <input id="city" placeholder="Type location...">
+    <div id="suggestions"></div>
+
+    <input id="lat" placeholder="Latitude">
+    <input id="lon" placeholder="Longitude">
+
+    <button onclick="detectLocation()">📍 Detect Location</button>
+    <button onclick="predict()">Predict Weather</button>
+</div>
+
+<h3>Click Anywhere on Map</h3>
+<div id="map"></div>
+
+<div id="modernUI" style="display:none; padding:20px;">
+
+    <h2 id="resCity"></h2>
+    <h1 id="resTemp"></h1>
+
+    <div class="main-flex">
+
+        <div class="glass-card forecast">
+            <h3>📅 10-Day Forecast</h3>
+            <div id="forecastList"></div>
+        </div>
+
+        <div class="data-grid">
+
+            <div class="glass-card">🌡 Feels <h3 id="feels"></h3></div>
+            <div class="glass-card">🌫 Visibility <h3 id="visibility"></h3></div>
+            <div class="glass-card">💧 Humidity <h3 id="humidity"></h3></div>
+            <div class="glass-card">ضغط Pressure <h3 id="pressure"></h3></div>
+            <div class="glass-card">🌫 AQI <h3 id="aqi"></h3></div>
+
+            <div class="glass-card full">
+                🧭 Wind
+                <div id="compass">⬆️</div>
+                <h3 id="windDir"></h3>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

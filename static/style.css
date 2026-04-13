@@ -1,0 +1,95 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    margin: 0;
+    transition: background 1s ease;
+}
+
+/* Weather Background */
+.rain { background: linear-gradient(to right, #3a6073, #16222a); }
+.clear { background: linear-gradient(to right, #56ccf2, #2f80ed); }
+.clouds { background: linear-gradient(to right, #757f9a, #d7dde8); }
+
+.card {
+    background: #f2f2f2;
+    color: black;
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+}
+
+#map {
+    height: 400px;
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+#suggestions {
+    background: white;
+    color: black;
+    width: 90%;
+    margin: auto;
+    border-radius: 8px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#suggestions div {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background: #eee;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.main-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    gap: 10px;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+#compass {
+    font-size: 40px;
+    transition: transform 0.5s ease;
+}
